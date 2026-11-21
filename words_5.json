@@ -1,7 +1,7 @@
 {
     "info": "words.json: List of possible Wordle words.",
-    "last_update": "2026-11-12",
-    "words_count": 2740,
+    "last_update": "2026-11-21",
+    "words_count": 2741,
     "words": [
         "aback",
         "abase",
@@ -2293,6 +2293,7 @@
         "steer",
         "stein",
         "steno",
+        "stent",
         "stern",
         "stick",
         "stiff",
