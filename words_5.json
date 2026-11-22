@@ -1,7 +1,7 @@
 {
     "info": "words.json: List of possible Wordle words.",
     "last_update": "2026-11-22",
-    "words_count": 2742,
+    "words_count": 2743,
     "words": [
         "aback",
         "abase",
@@ -2577,6 +2577,7 @@
         "unwed",
         "unzip",
         "upend",
+        "upped",
         "upper",
         "upset",
         "urban",
