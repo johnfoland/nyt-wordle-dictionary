@@ -1,7 +1,7 @@
 {
     "info": "words.json: List of possible Wordle words.",
-    "last_update": "2026-11-22",
-    "words_count": 2743,
+    "last_update": "2026-11-27",
+    "words_count": 2744,
     "words": [
         "aback",
         "abase",
@@ -2067,6 +2067,7 @@
         "sharp",
         "shave",
         "shawl",
+        "sheaf",
         "shear",
         "sheen",
         "sheep",
