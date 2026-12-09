@@ -1,7 +1,7 @@
 {
     "info": "words.json: List of possible Wordle words.",
-    "last_update": "2026-11-27",
-    "words_count": 2744,
+    "last_update": "2026-12-09",
+    "words_count": 2746,
     "words": [
         "aback",
         "abase",
@@ -1846,6 +1846,7 @@
         "quilt",
         "quirk",
         "quite",
+        "quits",
         "quota",
         "quote",
         "quoth",
@@ -2338,6 +2339,7 @@
         "sudsy",
         "suede",
         "sugar",
+        "suing",
         "suite",
         "sulky",
         "sully",
