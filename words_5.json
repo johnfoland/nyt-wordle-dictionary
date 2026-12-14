@@ -1,7 +1,7 @@
 {
     "info": "words.json: List of possible Wordle words.",
-    "last_update": "2026-12-09",
-    "words_count": 2746,
+    "last_update": "2026-12-14",
+    "words_count": 2747,
     "words": [
         "aback",
         "abase",
@@ -349,6 +349,7 @@
         "broad",
         "broil",
         "broke",
+        "bronc",
         "brood",
         "brook",
         "broom",
